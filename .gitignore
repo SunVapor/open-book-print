@@ -1,0 +1,9 @@
+/.tools/
+/.render/
+/.pages/
+/.tmp_pages/
+/demo/assets/
+/demo/output/
+/demo/Print.pdf
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+{
+  "title": "示例讲义开卷资料",
+  "output": "Print.pdf",
+  "chapters": ["示例讲义"],
+  "font": "Songti SC",
+  "raw_font": "Sarasa Mono SC",
+  "unnumbered_sections": ["内容提要"],
+  "keyword_section": "内容提要",
+  "nowrap_patterns": ["第\\s*\\d+(?:\\s*[、，,]\\s*\\d+)*\\s*(?:条|款|项|章|节)(?:\\s*第\\s*\\d+\\s*(?:条|款|项|章|节))*"]
+}
